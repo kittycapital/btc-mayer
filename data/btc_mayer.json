@@ -1,20 +1,20 @@
 {
   "metadata": {
-    "generated": "2026-12-03 10:46 UTC",
+    "generated": "2026-12-04 17:30 UTC",
     "source": "BTC_USD.csv",
     "dma_period": 200,
     "buy_threshold": 0.8,
     "sell_threshold": 2.4,
     "touch_threshold": 0.8,
     "simulation_amount": 10000,
-    "total_days": 4262
+    "total_days": 4263
   },
   "current": {
-    "price": 52848.55,
-    "dma200": 71184.54,
-    "mayer": 0.7424,
-    "percentile": 9.5,
-    "date": "2026-12-03"
+    "price": 50437.21,
+    "dma200": 71051.52,
+    "mayer": 0.7099,
+    "percentile": 7.1,
+    "date": "2026-12-04"
   },
   "chart_data": {
     "2014-09-17": {
@@ -3207,10 +3207,10 @@
       "dma200": 71307.44,
       "mayer": 0.8256
     },
-    "2026-12-03": {
-      "close": 52848.55,
-      "dma200": 71184.54,
-      "mayer": 0.7424
+    "2026-12-04": {
+      "close": 50437.21,
+      "dma200": 71051.52,
+      "mayer": 0.7099
     }
   },
   "histogram": [
@@ -3267,22 +3267,22 @@
       "range": "0.7-0.8",
       "low": 0.7,
       "high": 0.8,
-      "count": 354,
-      "pct": 8.31
+      "count": 355,
+      "pct": 8.33
     },
     {
       "range": "0.8-0.9",
       "low": 0.8,
       "high": 0.9,
       "count": 527,
-      "pct": 12.37
+      "pct": 12.36
     },
     {
       "range": "0.9-1.0",
       "low": 0.9,
       "high": 1.0,
       "count": 501,
-      "pct": 11.76
+      "pct": 11.75
     },
     {
       "range": "1.0-1.1",
@@ -3296,7 +3296,7 @@
       "low": 1.1,
       "high": 1.2,
       "count": 675,
-      "pct": 15.84
+      "pct": 15.83
     },
     {
       "range": "1.2-1.3",
@@ -3317,7 +3317,7 @@
       "low": 1.4,
       "high": 1.5,
       "count": 198,
-      "pct": 4.65
+      "pct": 4.64
     },
     {
       "range": "1.5-1.6",
@@ -3701,11 +3701,11 @@
     {
       "date": "2026-12-03",
       "date_label": "Dec 2026",
-      "price": 52848.55,
-      "dma200": 71184.54,
+      "price": 52760.89,
+      "dma200": 71184.1,
       "mayer": 0.74,
-      "min_mayer": 0.74,
-      "duration_days": 0,
+      "min_mayer": 0.71,
+      "duration_days": 1,
       "returns": {
         "1mo": null,
         "3mo": null,
