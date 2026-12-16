@@ -1,19 +1,19 @@
 {
   "metadata": {
-    "generated": "2026-12-16 03:58 UTC",
+    "generated": "2026-12-16 19:11 UTC",
     "source": "BTC_USD.csv",
     "dma_period": 200,
     "buy_threshold": 0.8,
     "sell_threshold": 2.4,
     "touch_threshold": 0.8,
     "simulation_amount": 10000,
-    "total_days": 4274
+    "total_days": 4275
   },
   "current": {
-    "price": 44796.71,
-    "dma200": 69420.06,
-    "mayer": 0.6453,
-    "percentile": 3.5,
+    "price": 43490.4,
+    "dma200": 69265.92,
+    "mayer": 0.6279,
+    "percentile": 2.4,
     "date": "2026-12-16"
   },
   "chart_data": {
@@ -3213,9 +3213,9 @@
       "mayer": 0.7174
     },
     "2026-12-16": {
-      "close": 44796.71,
-      "dma200": 69420.06,
-      "mayer": 0.6453
+      "close": 43490.4,
+      "dma200": 69265.92,
+      "mayer": 0.6279
     }
   },
   "histogram": [
@@ -3265,15 +3265,15 @@
       "range": "0.6-0.7",
       "low": 0.6,
       "high": 0.7,
-      "count": 233,
-      "pct": 5.45
+      "count": 234,
+      "pct": 5.47
     },
     {
       "range": "0.7-0.8",
       "low": 0.7,
       "high": 0.8,
       "count": 355,
-      "pct": 8.31
+      "pct": 8.3
     },
     {
       "range": "0.8-0.9",
