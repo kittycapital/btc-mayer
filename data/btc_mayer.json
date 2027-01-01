@@ -1,20 +1,20 @@
 {
   "metadata": {
-    "generated": "2026-12-31 16:50 UTC",
+    "generated": "2027-01-01 16:58 UTC",
     "source": "BTC_USD.csv",
     "dma_period": 200,
     "buy_threshold": 0.8,
     "sell_threshold": 2.4,
     "touch_threshold": 0.8,
     "simulation_amount": 10000,
-    "total_days": 4290
+    "total_days": 4291
   },
   "current": {
-    "price": 49130.84,
-    "dma200": 68016.77,
-    "mayer": 0.7223,
-    "percentile": 8.5,
-    "date": "2026-12-31"
+    "price": 49042.95,
+    "dma200": 67931.5,
+    "mayer": 0.7219,
+    "percentile": 8.4,
+    "date": "2027-01-01"
   },
   "chart_data": {
     "2014-09-17": {
@@ -3227,10 +3227,10 @@
       "dma200": 68099.67,
       "mayer": 0.7333
     },
-    "2026-12-31": {
-      "close": 49130.84,
-      "dma200": 68016.77,
-      "mayer": 0.7223
+    "2027-01-01": {
+      "close": 49042.95,
+      "dma200": 67931.5,
+      "mayer": 0.7219
     }
   },
   "histogram": [
@@ -3287,8 +3287,8 @@
       "range": "0.7-0.8",
       "low": 0.7,
       "high": 0.8,
-      "count": 363,
-      "pct": 8.46
+      "count": 364,
+      "pct": 8.48
     },
     {
       "range": "0.8-0.9",
@@ -3337,7 +3337,7 @@
       "low": 1.4,
       "high": 1.5,
       "count": 198,
-      "pct": 4.62
+      "pct": 4.61
     },
     {
       "range": "1.5-1.6",
@@ -3372,7 +3372,7 @@
       "low": 1.9,
       "high": 2.0,
       "count": 59,
-      "pct": 1.38
+      "pct": 1.37
     },
     {
       "range": "2.0-2.1",
@@ -3386,7 +3386,7 @@
       "low": 2.1,
       "high": 2.2,
       "count": 59,
-      "pct": 1.38
+      "pct": 1.37
     },
     {
       "range": "2.2-2.3",
@@ -3725,15 +3725,15 @@
       "dma200": 71184.1,
       "mayer": 0.74,
       "min_mayer": 0.61,
-      "duration_days": 28,
+      "duration_days": 29,
       "returns": {
-        "1mo": -6.9,
+        "1mo": -7.0,
         "3mo": null,
         "6mo": null,
         "12mo": null
       },
       "sim_values": {
-        "1mo": 9312,
+        "1mo": 9295,
         "3mo": null,
         "6mo": null,
         "12mo": null
